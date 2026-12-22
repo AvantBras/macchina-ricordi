@@ -27,7 +27,7 @@ dependencies = [
   "torchtext==0.18.0",
   "torchvision==0.29.1",
   "tqdm==4.70.1",
-  "transformers==5.22.2",
+  "transformers==5.25.0",
   "xformers==0.0.35",
 ]
 
